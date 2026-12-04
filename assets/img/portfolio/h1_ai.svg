@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+  <rect width="1200" height="750" fill="#fbfaf7"/>
+  <text x="60" y="140" font-size="27" font-weight="600" fill="#1c1917">一体化 AI 业务平台</text>
+  <text x="1140" y="134" font-size="14" fill="#a8a29e" text-anchor="end">卓望数码 · 广州分公司</text>
+  <text x="1140" y="158" font-size="13" fill="#c4bfb5" text-anchor="end">2025.03 – 2025.08</text>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2f6f5e" opacity=".75"/></marker></defs>
+  <rect x="60" y="236" width="195" height="248" rx="10" fill="#ffffff" stroke="#d9d3c8"/>
+  <text x="78" y="280" font-size="16.5" font-weight="600" fill="#1c1917">算力管理</text>
+  <text x="78" y="316" font-size="13" fill="#78716c">多架构算力调度</text>
+  <text x="78" y="341" font-size="13" fill="#78716c">多副本应用运行</text>
+  <path d="M257 360.0 H277" stroke="#2f6f5e" stroke-width="1.8" fill="none" marker-end="url(#ar)" opacity=".75"/>
+  <rect x="281" y="236" width="195" height="248" rx="10" fill="#ffffff" stroke="#d9d3c8"/>
+  <text x="299" y="280" font-size="16.5" font-weight="600" fill="#1c1917">模型管理</text>
+  <text x="299" y="316" font-size="13" fill="#78716c">微调任务编排</text>
+  <text x="299" y="341" font-size="13" fill="#78716c">版本与部署</text>
+  <path d="M478 360.0 H498" stroke="#2f6f5e" stroke-width="1.8" fill="none" marker-end="url(#ar)" opacity=".75"/>
+  <rect x="502" y="236" width="195" height="248" rx="10" fill="#ffffff" stroke="#d9d3c8"/>
+  <text x="520" y="280" font-size="16.5" font-weight="600" fill="#1c1917">数据治理</text>
+  <text x="520" y="316" font-size="13" fill="#78716c">多源异构数据集</text>
+  <text x="520" y="341" font-size="13" fill="#78716c">版本控制</text>
+  <text x="520" y="366" font-size="13" fill="#78716c">回流闭环</text>
+  <path d="M700 360.0 H720" stroke="#2f6f5e" stroke-width="1.8" fill="none" marker-end="url(#ar)" opacity=".75"/>
+  <rect x="724" y="236" width="195" height="248" rx="10" fill="#ffffff" stroke="#d9d3c8"/>
+  <text x="742" y="280" font-size="16.5" font-weight="600" fill="#1c1917">应用集市</text>
+  <text x="742" y="316" font-size="13" fill="#78716c">购买、分配</text>
+  <text x="742" y="341" font-size="13" fill="#78716c">生命周期管理</text>
+  <path d="M921 360.0 H941" stroke="#2f6f5e" stroke-width="1.8" fill="none" marker-end="url(#ar)" opacity=".75"/>
+  <rect x="945" y="236" width="195" height="248" rx="10" fill="#ffffff" stroke="#d9d3c8"/>
+  <text x="963" y="280" font-size="16.5" font-weight="600" fill="#1c1917">资源与权限</text>
+  <text x="963" y="316" font-size="13" fill="#78716c">项目空间隔离</text>
+  <text x="963" y="341" font-size="13" fill="#78716c">接口接入管控</text>
+  <rect x="60" y="556" width="1080" height="64" rx="9" fill="#f2efe8"/>
+  <text x="84" y="594" font-size="14" fill="#57534e">支撑大坝安全预警、智能客服等场景的模型训练与发布</text>
+</svg>

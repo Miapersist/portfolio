@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+  <rect width="1200" height="750" fill="#fbfaf7"/>
+  <text x="60" y="140" font-size="27" font-weight="600" fill="#1c1917">售后服务管理平台</text>
+  <text x="1140" y="134" font-size="14" fill="#a8a29e" text-anchor="end">大连橡胶行业某龙头企业</text>
+  <text x="1140" y="158" font-size="13" fill="#c4bfb5" text-anchor="end">2022.08 – 2023.06</text>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2f6f5e" opacity=".75"/></marker></defs>
+  <rect x="60" y="236" width="250" height="248" rx="10" fill="#ffffff" stroke="#d9d3c8"/>
+  <text x="78" y="280" font-size="16.5" font-weight="600" fill="#1c1917">需求调研</text>
+  <text x="78" y="316" font-size="13" fill="#78716c">售后团队与客户</text>
+  <text x="78" y="341" font-size="13" fill="#78716c">多轮访谈</text>
+  <path d="M312 360.0 H332" stroke="#2f6f5e" stroke-width="1.8" fill="none" marker-end="url(#ar)" opacity=".75"/>
+  <rect x="336" y="236" width="250" height="248" rx="10" fill="#ffffff" stroke="#d9d3c8"/>
+  <text x="354" y="280" font-size="16.5" font-weight="600" fill="#1c1917">方案设计</text>
+  <text x="354" y="316" font-size="13" fill="#78716c">工单、派单</text>
+  <text x="354" y="341" font-size="13" fill="#78716c">处理与回访</text>
+  <path d="M589 360.0 H609" stroke="#2f6f5e" stroke-width="1.8" fill="none" marker-end="url(#ar)" opacity=".75"/>
+  <rect x="613" y="236" width="250" height="248" rx="10" fill="#ffffff" stroke="#d9d3c8"/>
+  <text x="631" y="280" font-size="16.5" font-weight="600" fill="#1c1917">数据看板</text>
+  <text x="631" y="316" font-size="13" fill="#78716c">运维与业务指标</text>
+  <text x="631" y="341" font-size="13" fill="#78716c">实时大屏</text>
+  <path d="M866 360.0 H886" stroke="#2f6f5e" stroke-width="1.8" fill="none" marker-end="url(#ar)" opacity=".75"/>
+  <rect x="890" y="236" width="250" height="248" rx="10" fill="#ffffff" stroke="#d9d3c8"/>
+  <text x="908" y="280" font-size="16.5" font-weight="600" fill="#1c1917">上线培训</text>
+  <text x="908" y="316" font-size="13" fill="#78716c">客户与实施团队</text>
+  <text x="908" y="341" font-size="13" fill="#78716c">操作培训</text>
+  <rect x="60" y="556" width="1080" height="64" rx="9" fill="#f2efe8"/>
+  <text x="84" y="594" font-size="14" fill="#57534e">售后工单从电话与邮件流转改为系统派单</text>
+</svg>

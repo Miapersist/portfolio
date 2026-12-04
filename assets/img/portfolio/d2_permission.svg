@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+  <rect width="1200" height="720" fill="#fbfaf7"/>
+  <text x="60" y="62" font-size="26" font-weight="600" fill="#1c1917">用户权限 · 四层控制</text>
+  <text x="60" y="94" font-size="15" fill="#78716c">从「能不能进这个页面」到「这一行这一列的某个字段能不能看」，逐层收窄</text>
+
+  <!-- 第 1 层 -->
+  <rect x="60" y="130" width="1080" height="86" rx="10" fill="#ffffff" stroke="#d9d3c8"/>
+  <text x="88" y="166" font-size="16" font-weight="600" fill="#1c1917">① 功能权限</text>
+  <text x="88" y="194" font-size="13.5" fill="#57534e">按角色绑定页面与按钮，角色挂组织，人员通过导入或 IAM 同步获得</text>
+  <text x="1000" y="178" font-size="13" fill="#2f6f5e" text-anchor="end">菜单 / 操作</text>
+
+  <!-- 第 2 层 -->
+  <rect x="60" y="234" width="1080" height="196" rx="10" fill="#ffffff" stroke="#d9d3c8"/>
+  <text x="88" y="270" font-size="16" font-weight="600" fill="#1c1917">② 数据权限 · 六类维度</text>
+  <text x="88" y="298" font-size="13.5" fill="#57534e">维度之间按「全部取并」合并，命中任一维度即可见</text>
+  <g font-size="13" fill="#1c1917">
+    <rect x="88" y="318" width="150" height="40" rx="6" fill="#f2efe8"/><text x="163" y="344" text-anchor="middle">工厂权限</text>
+    <rect x="252" y="318" width="170" height="40" rx="6" fill="#f2efe8"/><text x="337" y="344" text-anchor="middle">品类分工权限</text>
+    <rect x="436" y="318" width="170" height="40" rx="6" fill="#f2efe8"/><text x="521" y="344" text-anchor="middle">物料分工权限</text>
+    <rect x="620" y="318" width="160" height="40" rx="6" fill="#f2efe8"/><text x="700" y="344" text-anchor="middle">创建人权限</text>
+    <rect x="794" y="318" width="150" height="40" rx="6" fill="#f2efe8"/><text x="869" y="344" text-anchor="middle">车型权限</text>
+    <rect x="958" y="318" width="154" height="40" rx="6" fill="#f2efe8"/><text x="1035" y="344" text-anchor="middle">组织架构权限</text>
+  </g>
+  <text x="88" y="392" font-size="12.5" fill="#a8a29e">组织架构维度：以登录人所属组织为起点，按组织关系表向下递归取全部下级组织，另设「含平级用户」开关，默认不勾</text>
+
+  <!-- 第 3 层 -->
+  <rect x="60" y="456" width="530" height="120" rx="10" fill="#ffffff" stroke="#d9d3c8"/>
+  <text x="88" y="492" font-size="16" font-weight="600" fill="#1c1917">③ 字段权限</text>
+  <text x="88" y="520" font-size="13.5" fill="#57534e">按菜单维度配置可见字段，两种配置方式</text>
+  <text x="88" y="548" font-size="13.5" fill="#57534e">按角色绑定 / 按人员例外</text>
+
+  <!-- 第 4 层 -->
+  <rect x="610" y="456" width="530" height="120" rx="10" fill="#ffffff" stroke="#d9d3c8"/>
+  <text x="638" y="492" font-size="16" font-weight="600" fill="#1c1917">④ 敏感字段与版本</text>
+  <text x="638" y="520" font-size="13.5" fill="#57534e">敏感字段登记后统一脱敏，含列表查询与导出</text>
+  <text x="638" y="548" font-size="13.5" fill="#57534e">价格类数据按版本控制可见性</text>
+
+  <!-- 收窄示意 -->
+  <g stroke="#2f6f5e" stroke-width="1.6" fill="none" opacity="0.55">
+    <path d="M116 216 V234"/><path d="M116 430 V456"/><path d="M340 430 V456"/><path d="M880 430 V456"/>
+  </g>
+
+  <text x="60" y="636" font-size="13" fill="#a8a29e">落地方式：数据权限不走 SQL 拼接，改为在过滤字段映射表里配置映射方式与参数名，运营可自行维护</text>
+  <text x="60" y="664" font-size="13" fill="#a8a29e">交付物：蓝图详设 1 份 · 原型 5 页 · 操作手册 30 张截图 · 核对清单</text>
+</svg>

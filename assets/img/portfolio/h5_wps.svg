@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+  <rect width="1200" height="750" fill="#fbfaf7"/>
+  <text x="60" y="140" font-size="27" font-weight="600" fill="#1c1917">WPS 用户反馈分析</text>
+  <text x="1140" y="134" font-size="14" fill="#a8a29e" text-anchor="end">珠海金山办公软件</text>
+  <text x="1140" y="158" font-size="13" fill="#c4bfb5" text-anchor="end">2019.07 – 2020.12</text>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2f6f5e" opacity=".75"/></marker></defs>
+  <rect x="60" y="236" width="195" height="248" rx="10" fill="#ffffff" stroke="#d9d3c8"/>
+  <text x="78" y="280" font-size="16.5" font-weight="600" fill="#1c1917">反馈采集</text>
+  <text x="78" y="316" font-size="13" fill="#78716c">9 万条有效反馈</text>
+  <path d="M257 360.0 H277" stroke="#2f6f5e" stroke-width="1.8" fill="none" marker-end="url(#ar)" opacity=".75"/>
+  <rect x="281" y="236" width="195" height="248" rx="10" fill="#ffffff" stroke="#d9d3c8"/>
+  <text x="299" y="280" font-size="16.5" font-weight="600" fill="#1c1917">数据清洗</text>
+  <text x="299" y="316" font-size="13" fill="#78716c">Python 清洗</text>
+  <text x="299" y="341" font-size="13" fill="#78716c">1 万条</text>
+  <path d="M478 360.0 H498" stroke="#2f6f5e" stroke-width="1.8" fill="none" marker-end="url(#ar)" opacity=".75"/>
+  <rect x="502" y="236" width="195" height="248" rx="10" fill="#ffffff" stroke="#d9d3c8"/>
+  <text x="520" y="280" font-size="16.5" font-weight="600" fill="#1c1917">痛点场景</text>
+  <text x="520" y="316" font-size="13" fill="#78716c">产出 9 个</text>
+  <text x="520" y="341" font-size="13" fill="#78716c">痛点场景</text>
+  <path d="M700 360.0 H720" stroke="#2f6f5e" stroke-width="1.8" fill="none" marker-end="url(#ar)" opacity=".75"/>
+  <rect x="724" y="236" width="195" height="248" rx="10" fill="#ffffff" stroke="#d9d3c8"/>
+  <text x="742" y="280" font-size="16.5" font-weight="600" fill="#1c1917">用户访谈</text>
+  <text x="742" y="316" font-size="13" fill="#78716c">视频访谈</text>
+  <text x="742" y="341" font-size="13" fill="#78716c">验证场景</text>
+  <path d="M921 360.0 H941" stroke="#2f6f5e" stroke-width="1.8" fill="none" marker-end="url(#ar)" opacity=".75"/>
+  <rect x="945" y="236" width="195" height="248" rx="10" fill="#ffffff" stroke="#d9d3c8"/>
+  <text x="963" y="280" font-size="16.5" font-weight="600" fill="#1c1917">改进落地</text>
+  <text x="963" y="316" font-size="13" fill="#78716c">推动多语言</text>
+  <text x="963" y="341" font-size="13" fill="#78716c">模板库上线</text>
+  <rect x="60" y="556" width="1080" height="64" rx="9" fill="#f2efe8"/>
+  <text x="84" y="594" font-size="14" fill="#57534e">海外版反馈分析输出英文痛点报告</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+  <rect width="1200" height="750" fill="#fbfaf7"/>
+  <text x="60" y="140" font-size="27" font-weight="600" fill="#1c1917">daily-todo</text>
+  <text x="1140" y="134" font-size="14" fill="#a8a29e" text-anchor="end">个人项目 · 自用并开放给朋友使用</text>
+  <text x="1140" y="158" font-size="13" fill="#c4bfb5" text-anchor="end">2026.06 – 至今</text>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2f6f5e" opacity=".75"/></marker></defs>
+  <rect x="60" y="236" width="195" height="248" rx="10" fill="#ffffff" stroke="#d9d3c8"/>
+  <text x="78" y="280" font-size="16.5" font-weight="600" fill="#1c1917">录入待办</text>
+  <text x="78" y="316" font-size="13" fill="#78716c">分组、优先级</text>
+  <text x="78" y="341" font-size="13" fill="#78716c">逾期天数提示</text>
+  <path d="M257 360.0 H277" stroke="#2f6f5e" stroke-width="1.8" fill="none" marker-end="url(#ar)" opacity=".75"/>
+  <rect x="281" y="236" width="195" height="248" rx="10" fill="#ffffff" stroke="#d9d3c8"/>
+  <text x="299" y="280" font-size="16.5" font-weight="600" fill="#1c1917">当日播报</text>
+  <text x="299" y="316" font-size="13" fill="#78716c">固定时点推送</text>
+  <text x="299" y="341" font-size="13" fill="#78716c">未完成项</text>
+  <path d="M478 360.0 H498" stroke="#2f6f5e" stroke-width="1.8" fill="none" marker-end="url(#ar)" opacity=".75"/>
+  <rect x="502" y="236" width="195" height="248" rx="10" fill="#ffffff" stroke="#d9d3c8"/>
+  <text x="520" y="280" font-size="16.5" font-weight="600" fill="#1c1917">自动落库</text>
+  <text x="520" y="316" font-size="13" fill="#78716c">完成情况写入</text>
+  <text x="520" y="341" font-size="13" fill="#78716c">当日日记</text>
+  <path d="M700 360.0 H720" stroke="#2f6f5e" stroke-width="1.8" fill="none" marker-end="url(#ar)" opacity=".75"/>
+  <rect x="724" y="236" width="195" height="248" rx="10" fill="#ffffff" stroke="#d9d3c8"/>
+  <text x="742" y="280" font-size="16.5" font-weight="600" fill="#1c1917">复盘生成</text>
+  <text x="742" y="316" font-size="13" fill="#78716c">周 / 月复盘</text>
+  <text x="742" y="341" font-size="13" fill="#78716c">直接基于数据出</text>
+  <path d="M921 360.0 H941" stroke="#2f6f5e" stroke-width="1.8" fill="none" marker-end="url(#ar)" opacity=".75"/>
+  <rect x="945" y="236" width="195" height="248" rx="10" fill="#ffffff" stroke="#d9d3c8"/>
+  <text x="963" y="280" font-size="16.5" font-weight="600" fill="#1c1917">经验卡</text>
+  <text x="963" y="316" font-size="13" fill="#78716c">沉淀进个人</text>
+  <text x="963" y="341" font-size="13" fill="#78716c">知识库</text>
+  <rect x="60" y="556" width="1080" height="64" rx="9" fill="#f2efe8"/>
+  <text x="84" y="594" font-size="14" fill="#57534e">待办、日记、复盘、经验卡在同一条链上，不用重复抄一遍；数据本地存储并同步云端</text>
+</svg>

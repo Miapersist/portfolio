@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+  <rect width="1200" height="720" fill="#fbfaf7"/>
+  <text x="60" y="62" font-size="26" font-weight="600" fill="#1c1917">国际销售定价 · 三段定价链</text>
+  <text x="60" y="94" font-size="15" fill="#78716c">一条需求链贯穿采购、生管、财务三个部门，每段各自出单、各自审批</text>
+
+  <!-- 泳道标题 -->
+  <g font-size="14" fill="#78716c">
+    <text x="60" y="150">采购外作成本</text>
+    <text x="470" y="150">生管内作成本</text>
+    <text x="880" y="150">财务销售定价</text>
+  </g>
+
+  <!-- 三个阶段 -->
+  <g>
+    <rect x="60" y="168" width="340" height="150" rx="10" fill="#ffffff" stroke="#d9d3c8"/>
+    <text x="84" y="204" font-size="18" font-weight="600" fill="#1c1917">采购定价单</text>
+    <text x="84" y="234" font-size="13.5" fill="#57534e">零件费 · 工装费 · 市况联动</text>
+    <text x="84" y="258" font-size="13.5" fill="#57534e">取货物流 · 包装拆解费</text>
+    <text x="84" y="290" font-size="12.5" fill="#a8a29e">值比例按 CBU / KD 分别维护</text>
+
+    <rect x="470" y="168" width="340" height="150" rx="10" fill="#ffffff" stroke="#d9d3c8"/>
+    <text x="494" y="204" font-size="18" font-weight="600" fill="#1c1917">生管定价单</text>
+    <text x="494" y="234" font-size="13.5" fill="#57534e">海运费 · 保险费 · 报关费</text>
+    <text x="494" y="258" font-size="13.5" fill="#57534e">仅埃安直销客户由生管填写</text>
+    <text x="494" y="290" font-size="12.5" fill="#a8a29e">KD 比 CBU 多这一环</text>
+
+    <rect x="880" y="168" width="260" height="150" rx="10" fill="#ffffff" stroke="#d9d3c8"/>
+    <text x="904" y="204" font-size="18" font-weight="600" fill="#1c1917">财务销售定价单</text>
+    <text x="904" y="234" font-size="13.5" fill="#57534e">内作费代填</text>
+    <text x="904" y="258" font-size="13.5" fill="#57534e">市场法价格取低</text>
+    <text x="904" y="290" font-size="12.5" fill="#a8a29e">下发埃安 SAP</text>
+  </g>
+
+  <!-- 箭头 -->
+  <g stroke="#2f6f5e" stroke-width="2" fill="none" marker-end="url(#a)">
+    <path d="M404 243 H462"/>
+    <path d="M814 243 H872"/>
+  </g>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2f6f5e"/>
+    </marker>
+  </defs>
+
+  <!-- 客户口径 -->
+  <text x="60" y="378" font-size="15" font-weight="600" fill="#1c1917">同一套价格，三类客户口径不同</text>
+  <g>
+    <rect x="60" y="396" width="340" height="112" rx="10" fill="#f2efe8"/>
+    <text x="84" y="428" font-size="15" font-weight="600" fill="#1c1917">泰国客户</text>
+    <text x="84" y="456" font-size="13.5" fill="#57534e">零件级传 FOB + 海运 + 保险</text>
+    <text x="84" y="482" font-size="13.5" fill="#57534e">三者相加即 CIF</text>
+
+    <rect x="470" y="396" width="340" height="112" rx="10" fill="#f2efe8"/>
+    <text x="494" y="428" font-size="15" font-weight="600" fill="#1c1917">广汽国际 · 麦格纳</text>
+    <text x="494" y="456" font-size="13.5" fill="#57534e">零件级传 FOB</text>
+    <text x="494" y="482" font-size="13.5" fill="#57534e">不含海运与保险</text>
+
+    <rect x="880" y="396" width="260" height="112" rx="10" fill="#f2efe8"/>
+    <text x="904" y="428" font-size="15" font-weight="600" fill="#1c1917">印尼客户</text>
+    <text x="904" y="456" font-size="13.5" fill="#57534e">FOB，不传海运保险</text>
+    <text x="904" y="482" font-size="13.5" fill="#57534e">按单台套单独填写</text>
+  </g>
+
+  <!-- 底部规则 -->
+  <g>
+    <rect x="60" y="552" width="1080" height="108" rx="10" fill="#ffffff" stroke="#d9d3c8"/>
+    <g font-size="13.5">
+      <text x="88" y="588" fill="#78716c">审批流</text>
+      <text x="88" y="616" fill="#1c1917">GIO → 集团 BPM，改造后统一走 BPM</text>
+      <text x="466" y="588" fill="#78716c">定时规则</text>
+      <text x="466" y="616" fill="#1c1917">每天 5:00，按已生效 MTO 生成 MTOC</text>
+      <text x="858" y="588" fill="#78716c">本次改造范围</text>
+      <text x="858" y="616" fill="#1c1917">19 个页面 · 2 品牌 · 3 段链路</text>
+    </g>
+  </g>
+</svg>
